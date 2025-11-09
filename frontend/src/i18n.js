@@ -1,0 +1,73 @@
+import { createI18n } from "vue-i18n"
+
+const messages = {
+  de: {
+    settings: "Einstellungen",
+    language: "Sprache",
+    selectLanguage: "Sprache auswählen",
+    save: "Speichern",
+    german: "Deutsch",
+    english: "Englisch",
+    roomBooking: "Raumbelegung",
+
+    roomBookingSubtitle: "Übersicht aller Buchungen",
+    filterOptions: "Filteroptionen",
+    location: "Standort",
+    allLocations: "Alle Standorte",
+    onlyBooked: "Nur belegte Räume",
+    roomName: "Raumname",
+    searchPlaceholder: "z. B. OP-Raum 3",
+    newBooking: "Neue Buchung",
+    exportBookings: "Buchungen exportieren",
+    bookingDetails: "Buchungsdetails",
+    bookedBy: "Gebucht von",
+    bookedFromTo: "Gebucht im Zeitraum von",
+    purpose: "Zweck",
+    status: "Status",
+    active: "Aktiv",
+    cancelled: "Storniert",
+    cancelBooking: "Buchung stornieren",
+    confirmCancel: "Möchten Sie diese Buchung wirklich stornieren?",
+    successCancel: "✅ Buchung wurde erfolgreich storniert.",
+    failCancel: "Fehler beim Stornieren der Buchung.",
+  },
+  en: {
+    settings: "Settings",
+    language: "Language",
+    selectLanguage: "Select language",
+    save: "Save",
+    german: "German",
+    english: "English",
+
+    roomBooking: "Room Booking",
+    roomBookingSubtitle: "Overview of all bookings",
+    filterOptions: "Filter options",
+    location: "Location",
+    allLocations: "All locations",
+    onlyBooked: "Only booked rooms",
+    roomName: "Room name",
+    searchPlaceholder: "e.g., Operating Room 3",
+    newBooking: "New Booking",
+    exportBookings: "Export Bookings",
+    bookingDetails: "Booking Details",
+    bookedBy: "Booked by",
+    bookedFromTo: "Booked from-to",
+    purpose: "Purpose",
+    status: "Status",
+    active: "Active",
+    cancelled: "Cancelled",
+    cancelBooking: "Cancel Booking",
+    confirmCancel: "Do you really want to cancel this booking?",
+    successCancel: "✅ Booking successfully cancelled.",
+    failCancel: "Error while cancelling the booking.",
+  },
+}
+
+const savedLang = localStorage.getItem("lang") || "de"
+
+export const i18n = createI18n({
+  legacy: false,
+  locale: savedLang,
+  fallbackLocale: "de",
+  messages,
+})
